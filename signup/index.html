@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="../assets/css/signup.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Signup</h2>
+    <form id="signupForm">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter your Username" required>
+        <p class="error" id="usernameError"></p>
+
+        <label for="Email">Email</label>
+        <input type="text" id="email" placeholder="Enter your email" required>
+        <p class="error" id="emailError"></p>
+        
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+        <p class="error" id="passwordError"></p>
+      <button type="submit">Signup</button>
+      <small>Already have an account? <span><a href="../login/index.html">Login</a></span></small>
+    </form>
+  </div>
+  <script src="../javascipt/signup.js"></script>
+</body>
+</html>

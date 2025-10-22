@@ -1,0 +1,138 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background-color: #24243B;
+  padding: clamp(20px, 8vw, 80px);
+  color: #E0D6FF;
+  font-family: Arial, sans-serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  width: clamp(320px, 30vw, 700px);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: #1E1E2F;
+  border-radius: 10px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.25);
+  animation: fadeIn 0.6s ease;
+}
+
+.container:hover {
+  box-shadow: 0px 10px 24px rgba(127, 0, 255, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 14px;
+  color: #E0D6FF;
+  margin-bottom: 15px;
+  border: 1px solid #9B5DE5;
+  background-color: #3C3B5A;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #B983FF;
+  box-shadow: 0 0 6px #7F00FF;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #7F00FF;
+  color: #E0D6FF;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #7F00FF, #9B5DE5);
+  transform: scale(1.03);
+  box-shadow: 0 0 12px rgba(155, 93, 229, 0.4);
+}
+
+
+button a {
+  color: #E0D6FF;
+  text-decoration: none;
+}
+
+/* Links */
+span a {
+  color: #7F00FF;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: right;
+}
+
+span a:hover {
+  text-decoration: underline;
+}
+
+/* Error Messages */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    padding: 30px;
+    width: 100%;
+  }
+
+  input,
+  button {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+}

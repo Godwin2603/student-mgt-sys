@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student management system</title>
+    <link rel="stylesheet" href="../assets/css/form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+     <nav>
+        <p class="menu-toggle">&#9776;</p>
+        <h2>Student Management system</h2>
+        <img src="../assets/media/logo.png" alt="">
+    <ul>
+        <li><a href="../index.html"><i class="fa fa-home"></i>home</a></li>
+        <li><a href="../about/index.html"><i class="fa fa-user"></i>about</a></li>
+        <li><a href="../contact/index.html"><i class="fa fa-comment"></i>contact</a></li>
+     </ul>
+ </nav>
+        <div class="main" >
+            <div class="container">
+        <div class="form-container">
+            <h1>Student Management system</h1>
+        <form action="">
+            <input type="text" placeholder="Enter name" required title="Please fill out this field" id="user-name"><br>
+            <p id="error1"></p>
+            <input type="number" placeholder="Enter age" required title="Please fill out this field" id="user-age"><br>
+            <p id="error2"></p>
+            <input type="text" placeholder="Courses" required title="Please fill out this field" id="user-course"><br>
+            <p id="error3"></p>
+            <input type="password" placeholder="Password" required title="Please fill out this field" id="password"><br>
+            <p id="error4"></p>
+            <button id="add">Add Student</button>
+        </form>
+        <div id="list">
+            <ul id="error"></ul>
+            
+        </div>
+       <div class="btns">
+         <button id="display">View all students</button>
+        <button id="delete">Clear all students</button>
+       </div>
+    </div>
+    </div>
+    </div>
+    <script src="../javascipt/form.js"></script>
+</body>
+</html>

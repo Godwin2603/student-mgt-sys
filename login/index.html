@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../assets/css/login.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Login</h2>
+    <form id="loginForm">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter your Username" required>
+        <p id="usernameError"></p>
+        
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+        <p id="passwordError"></p>
+
+      <button>Login</button>
+      <small>Don't have an account? <span><a href="../signup/index.html">Signup</a></span></small>
+    </form>
+  </div>
+ <script src="../javascipt/login.js"></script>
+</body>
+</html>
